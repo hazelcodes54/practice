@@ -66,3 +66,68 @@
 
 
 # Multiple if conditions
+
+# height = (int(input("What is your height in cm? ")))
+# bill = 0
+
+# if height >= 120:
+#     print("You can ride! ")
+#     age = int(input("What is your age? "))
+#     if age <= 12:
+#         bill = 5
+#         print("Children's tickets are $5 ")
+#     elif age <= 18:
+#         bill = 7
+#         print("Youth tickets are $7 ")
+#     else:
+#         bill = 12
+#         print("Adult ticket's are $12 ")
+
+#     wants_photo = input("Do you want a photo taken? Type Y for yes and N for no")
+#     if wants_photo == 'Y':
+#         # add $3 to their bill
+#         bill += 3
+
+#     print(f"Your final bill is ${bill}")
+# else:
+#     print("Sorry you can't ride, you're too short!")
+
+
+# Pizza order practice
+
+# print("Welcome to the Python Pizza Deliveries!")
+# size = input("What siza pizza do you want? S, M, or L: ")
+# pepperoni = input("Do you want pepperoni on your pizza? ")
+# extra_cheese = input("Do you want extra cheese? ")
+
+
+# small_pizza = 15
+# medium_pizza = 20
+# large_pizza = 25
+# total_bill = 0
+
+# if size == 'S':
+#     total_bill += 15
+# elif size == 'M':
+#     total_bill += 20
+# elif size == 'L':
+#     total_bill += 25
+# else:
+#     print("You typed the wrong input")
+
+# if pepperoni == 'Y':
+#     if size == 'S':
+#         total_bill += 2
+#     else:
+#         total_bill += 3
+
+# if extra_cheese == 'Y':
+#     total_bill += 1
+
+# print(f"Your total bill is: ${total_bill}.")
+
+
+# Logical Operators
+# A and B  both have to be true for the whole line to be true
+# C or D
+# not E
