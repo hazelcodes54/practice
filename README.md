@@ -61,11 +61,3 @@ Each day will have its own folder containing coding exercises, projects, and pra
 ## 🔥 Daily Commitment
 
 I will aim to code every day for 100 days and commit my work to this repository to document my progress, stay accountable, and build consistency.
-
-## 📖 Course
-
-[100 Days of Code: The Complete Python Pro Bootcamp – Udemy](https://www.udemy.com/course/100-days-of-code/)
-
----
-
-*Progress over perfection. One day, one project, and one commit at a time.* 🚀
