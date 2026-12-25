@@ -130,4 +130,33 @@
 # Logical Operators
 # A and B  both have to be true for the whole line to be true
 # C or D
-# not E
+# not E 
+
+height = (int(input("What is your height in cm? ")))
+bill = 0
+
+if height >= 120:
+    print("You can ride! ")
+    age = int(input("What is your age? "))
+    if age <= 12:
+        bill = 5
+        print("Children's tickets are $5 ")
+    elif age <= 18:
+        bill = 7
+        print("Youth tickets are $7 ")
+    elif age >= 45 and age <= 55:
+        # a more simpler way to write this:
+        # elif 45 <= age <= 55: 
+        print("Everything is going to be ok. Free ride on us!")
+    else:
+        bill = 12
+        print("Adult ticket's are $12 ")
+
+    wants_photo = input("Do you want a photo taken? Type Y for yes and N for no")
+    if wants_photo == 'Y':
+        # add $3 to their bill
+        bill += 3
+
+    print(f"Your final bill is ${bill}")
+else:
+    print("Sorry you can't ride, you're too short!")
