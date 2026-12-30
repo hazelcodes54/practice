@@ -26,6 +26,45 @@
 
 
 #coin-toss game
-import random
-random_output = random.choice(["heads", "tails"])
-print(random_output)
+# import random
+# random_output = random.choice(["heads", "tails"])
+# print(random_output)
+
+# Data Structures
+# Lists
+
+# fruits = [item1, item2]  can be any data type
+
+# fruits = ["cherry", "Apple", "Pear"]
+
+# states_in_America = ["Deleware", "Pennsylvania", "and so on..."]
+# print(states_in_America[-2]) # this is going to count backwards
+
+# states_in_America = ["Deleware", "Pennsylvania", "and so on..."]
+# states_in_America[1] = "pencilvania"
+
+# print(states_in_America)  #you can change any item in the list easily
+
+# you can also add to the list as well
+# states_in_America = ["Deleware", "Pennsylvania", "and so on..."]
+# states_in_America[1] = "pencilvania"
+
+# # add an item to the end of the list
+
+# # states_in_America[-1] += "California"
+
+# # or you can also write it like this using the append function:
+
+# states_in_America.append("California")
+
+# print(states_in_America)
+
+# you can also use the extend function to extend the amount of lists in your items:
+
+states_in_America = ["Deleware", "Pennsylvania", "and so on..."]
+states_in_America[1] = "pencilvania"
+
+
+states_in_America.extend(["California", "Massachussets"])
+
+print(states_in_America)
