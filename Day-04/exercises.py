@@ -61,10 +61,21 @@
 
 # you can also use the extend function to extend the amount of lists in your items:
 
-states_in_America = ["Deleware", "Pennsylvania", "and so on..."]
-states_in_America[1] = "pencilvania"
+# states_in_America = ["Deleware", "Pennsylvania", "and so on..."]
+# states_in_America[1] = "pencilvania"
 
 
-states_in_America.extend(["California", "Massachussets"])
+# states_in_America.extend(["California", "Massachussets"])
 
-print(states_in_America)
+# print(states_in_America)
+
+
+# Who will pay the bill?
+# import random
+# friends = ["Alice", "Bob", "Charlie", "David", "Emanuel"]
+# # GOAL: print out a random name from this list
+
+# friends = (random.choice(friends))
+# print(friends)
+
+# IndexErrors and working with Nested Lists
